@@ -63,7 +63,7 @@ curl --location --request POST '{node endpoint}:{node port}' \
   "jsonrpc": "2.0",
   "id": 3,
   "result": [
-    **"0x08d1f47128f5c04d7a4aee69e90642645059acd6"** # genesis account wallet address
+    "0x08d1f47128f5c04d7a4aee69e90642645059acd6" # genesis account wallet address
   ]
 }
 ```
@@ -78,7 +78,7 @@ curl --location --request POST '{node endpoint}:{node port}' \
     "id": 4,
     "method": "eth_getBalance",
     "params": [
-        **"0x08d1f47128f5c04d7a4aee69e90642645059acd6"**, # genesis account wallet address
+        "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # genesis account wallet address
         "latest"
     ]
 }'
@@ -113,7 +113,7 @@ curl --location --request POST 'http://{node endpoint}:{node port}' \
 {
     "jsonrpc": "2.0",
     "id": 5,
-    "result": **"0x2bc05c71899ecff51c80952ba8ed444796499118"** # new account wallet address
+    "result": "0x2bc05c71899ecff51c80952ba8ed444796499118" # new account wallet address
 }
 ```
 
@@ -127,8 +127,8 @@ curl --location --request POST 'http://{node endpoint}:{node port}' \
     "id": 6,
     "method": "personal_unlockAccount",
     "params": [
-        **"0x08d1f47128f5c04d7a4aee69e90642645059acd6"**, # genesis account wallet address
-        **"5uper53cr3t"** # genesis account password
+        "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # genesis account wallet address
+        "5uper53cr3t" # genesis account password
     ]
 }'
 ```
@@ -153,8 +153,8 @@ curl --location --request POST '{node endpoint}:{node port}' \
     "method": "eth_sendTransaction",
     "params": [
         {
-            "from": **"0x08d1f47128f5c04d7a4aee69e90642645059acd6"**, # genesis account wallet address
-            "to": **"0x2bc05c71899ecff51c80952ba8ed444796499118"**, # new account wallet address
+            "from": "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # genesis account wallet address
+            "to": "0x2bc05c71899ecff51c80952ba8ed444796499118", # new account wallet address
             "value": "0xf4240" # must be hexadecimal number and in wei unit
         }
     ]
@@ -166,7 +166,7 @@ curl --location --request POST '{node endpoint}:{node port}' \
 {
     "jsonrpc": "2.0",
     "id": 7,
-    "result": **"0xa96de080dfcb9c5f908528b92d3df55a0e230cf4e48ae178bb220862c2a544c7"** # Transaction hash
+    "result": "0xa96de080dfcb9c5f908528b92d3df55a0e230cf4e48ae178bb220862c2a544c7" # Transaction hash
 }
 ```
 
@@ -179,7 +179,7 @@ curl --location --request POST '{node endpoint}:{node port}' \
     "jsonrpc": "2.0",
     "id": 8,
     "method": "eth_getTransactionByHash",
-    "params": **["0xa96de080dfcb9c5f908528b92d3df55a0e230cf4e48ae178bb220862c2a544c7"]** # Transaction hash
+    "params": ["0xa96de080dfcb9c5f908528b92d3df55a0e230cf4e48ae178bb220862c2a544c7"] # Transaction hash
 }'
 ```
 
