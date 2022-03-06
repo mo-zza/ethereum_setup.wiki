@@ -44,7 +44,7 @@ curl --location --request POST '{node endpoint}:{node port}' \
 }
 ```
 
-# 3. Get genesis account
+# 3. Get account
 ## CURL
 ```shell
 curl --location --request POST '{node endpoint}:{node port}' \
@@ -63,12 +63,12 @@ curl --location --request POST '{node endpoint}:{node port}' \
   "jsonrpc": "2.0",
   "id": 3,
   "result": [
-    "0x08d1f47128f5c04d7a4aee69e90642645059acd6" # genesis account wallet address
+    "0x08d1f47128f5c04d7a4aee69e90642645059acd6" # account wallet address
   ]
 }
 ```
 
-# 4. Get genesis account balance
+# 4. Get account balance
 ## CURL
 ```shell
 curl --location --request POST '{node endpoint}:{node port}' \
@@ -78,7 +78,7 @@ curl --location --request POST '{node endpoint}:{node port}' \
     "id": 4,
     "method": "eth_getBalance",
     "params": [
-        "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # genesis account wallet address
+        "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # account wallet address
         "latest"
     ]
 }'
@@ -127,7 +127,7 @@ curl --location --request POST 'http://{node endpoint}:{node port}' \
     "id": 6,
     "method": "personal_unlockAccount",
     "params": [
-        "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # genesis account wallet address
+        "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # old account wallet address
         "5uper53cr3t" # genesis account password
     ]
 }'
@@ -153,7 +153,7 @@ curl --location --request POST '{node endpoint}:{node port}' \
     "method": "eth_sendTransaction",
     "params": [
         {
-            "from": "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # genesis account wallet address
+            "from": "0x08d1f47128f5c04d7a4aee69e90642645059acd6", # old account wallet address
             "to": "0x2bc05c71899ecff51c80952ba8ed444796499118", # new account wallet address
             "value": "0xf4240" # must be hexadecimal number and in wei unit
         }
